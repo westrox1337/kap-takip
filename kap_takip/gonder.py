@@ -1,4 +1,4 @@
-"""Bildirimleri Telegram'a ve Discord'a gönderir, terminale yazar."""
+"""Bildirimleri Telegram'a ve Discord'a gönderir; mesaj metnini hazırlar."""
 from __future__ import annotations
 
 import html
