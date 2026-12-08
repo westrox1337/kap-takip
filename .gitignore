@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+
+# gizli bilgiler ve çalışma durumu
+kap-takip.json
+kap-takip-durum.json
+*.tmp
+.env

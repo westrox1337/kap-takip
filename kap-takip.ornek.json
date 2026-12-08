@@ -1,0 +1,15 @@
+{
+  "sirketler": ["THYAO", "ASELS", "GARAN"],
+  "anahtar_kelimeler": [],
+  "iliskili_bildirimler": true,
+  "kontrol_araligi_saniye": 300,
+  "geriye_bakis_gun": 1,
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "discord": {
+    "webhook_url": ""
+  },
+  "durum_dosyasi": "kap-takip-durum.json"
+}
